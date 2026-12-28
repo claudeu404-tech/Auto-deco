@@ -1,0 +1,13 @@
+{
+  "geode": "6.2.0",
+  "gd": { "android": "2.2091" },
+  "id": "vanya.auto-decor",
+  "name": "Auto Decor",
+  "version": "v1.0.0",
+  "developer": "vanya",
+  "description": "Glow and pillars for selected blocks, with undo.",
+  "settings": {
+    "glow-id": { "type": "int", "name": "Glow object ID", "default": 503 },
+    "pillar-id": { "type": "int", "name": "Pillar object ID", "default": 15 }
+  }
+}
